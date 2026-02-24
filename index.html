@@ -1,0 +1,27 @@
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <script src="https://www.paypal.com/sdk/js?client-id=sb&currency=EUR"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baccha Festival - Tickets SBT</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.dynamic.xyz/sdk/latest/dynamic.js"></script>
+  <script src="config.js" defer></script>
+
+  <script src="qr.js" defer></script>
+  <script src="dynamic.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <video autoplay loop muted playsinline id="bg-video" style="position:fixed;top:0;left:0;width:100vw;height:100vh;object-fit:cover;z-index:-1;">
+    <source src="https://cdn.pixabay.com/video/2023/03/14/17/36/156964-813963973b.mp4" type="video/mp4" />
+    <!-- Vidéo libre de droits : ambiance concert musique (Pixabay) -->
+  </video>
+  <img class="baccha-logo" src="https://cdn-icons-png.flaticon.com/512/2917/2917991.png" alt="Baccha Festival Logo" />
+  <h1>Baccha Festival 2026</h1>
+  <div id="app"></div>
+</body>
+</html>

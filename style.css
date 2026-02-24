@@ -1,0 +1,80 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: transparent;
+  margin: 0;
+  padding: 0;
+}
+.baccha-logo {
+  display: block;
+  margin: 0 auto 24px auto;
+  width: 120px;
+  filter: drop-shadow(0 2px 8px #ff6f00);
+}
+#app {
+  max-width: 480px;
+  margin: 40px auto;
+  background: rgba(255,255,255,0.92);
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(255,111,0,0.15);
+  padding: 36px 28px;
+  border: 2px solid #ffb347;
+  position: relative;
+  z-index: 1;
+}
+.baccha-logo {
+  display: block;
+  margin: 0 auto 24px auto;
+  width: 120px;
+}
+h1 {
+  text-align: center;
+  color: #ff6f00;
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+h2 {
+  color: #e65100;
+  margin-bottom: 8px;
+}
+input, button {
+  font-size: 1rem;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ffb347;
+}
+button {
+  background: #ff6f00;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(255,111,0,0.08);
+}
+button:hover {
+  background: #e65100;
+}
+.ticket {
+  background: #fff3e0;
+  border-radius: 12px;
+  margin: 16px 0;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #ffb347;
+  box-shadow: 0 2px 12px rgba(255,111,0,0.07);
+}
+.qr {
+  width: 100px;
+  height: 100px;
+  margin: 12px 0;
+}
+.festival-note {
+  text-align: center;
+  color: #e65100;
+  font-size: 1.1rem;
+  margin-bottom: 18px;
+}
