@@ -120,13 +120,15 @@ function renderTickets(container) {
       <div>
         <b>Ticket Baccha #${idx+1}</b> (${typeLabel})<br>
         SBT: <span style="color:#ff6f00">${ticket.id}</span><br>
-        Adresse: <span style="color:#e65100">${state.wallet}</span>
+        Adresse: <span style="color:#e65100">${state.wallet}</span><br>
+        Clé de sécurité : <span style="color:#388e3c">${ticket.signature}</span>
       </div>
       <div class="qr" id="qr-${idx}"></div>
       <button onclick="window.downloadTicket(${idx})">Télécharger le ticket</button>
     `;
     container.appendChild(div);
-    window.generateQR(`BacchaFestival2026|Ticket-${ticket.id}|${state.wallet}|${ticket.type}`, `qr-${idx}`);
+    // Ajoute la clé de sécurité dans le QR
+    window.generateQR(`BacchaFestival2026|Ticket-${ticket.id}|${state.wallet}|${ticket.type}|${ticket.signature}`, `qr-${idx}`);
   });
 }
 
